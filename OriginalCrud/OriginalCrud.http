@@ -1,0 +1,6 @@
+@OriginalCrud_HostAddress = http://localhost:5221
+
+GET {{OriginalCrud_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
